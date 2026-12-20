@@ -14,7 +14,7 @@
 | 📄 **Plugin page** | Available from the dashboard menu: check status, latest translated changelog, settings. |
 | 🌍 **Translated release notes** | GitHub release notes (written in English) are translated with Google, LibreTranslate or DeepL, without breaking their formatting. A button switches back to the original text. |
 | 📝 **Activity log** | An entry is added to the Jellyfin activity log for each new release. |
-| 📣 **Notifications** | A message in administrators' Jellyfin sessions and, optionally, a ntfy, Discord, Telegram or webhook notification. |
+| 📣 **Notifications** | A message in administrators' Jellyfin sessions and, optionally, a ntfy, Discord, Telegram or webhook notification. See [[Notifications|Setting-up-notifications]]. |
 | ⏱️ **Scheduled task** | Releases are checked at server startup, then every 6 hours. |
 
 ## How it works
@@ -30,6 +30,7 @@
 ## Going further
 
 - [[Translation]]: choosing a service, languages, how it works.
+- [[Notifications|Setting-up-notifications]]: message in Jellyfin, ntfy, Discord, Telegram, webhook.
 - [[Dashboard banner|Dashboard-banner]]: how the banner is added, Docker and the File Transformation plugin.
 - [[Troubleshooting]]: frequent questions and fixes.
 - [[Development]]: build, test, publish a release, API.

@@ -37,6 +37,8 @@ Details in [[Translation]].
 
 ## Notifications tab
 
+Step-by-step setup for each service, a Home Assistant example and troubleshooting: see [[Notifications|Setting-up-notifications]].
+
 | Setting | Default | Description |
 |---|---|---|
 | **Show a message in administrators' Jellyfin sessions** | on | “Jellyfin X is available” message on every connected device (web, mobile app, TV). An administrator who is away sees it at their next sign-in. Once per administrator and per release. |

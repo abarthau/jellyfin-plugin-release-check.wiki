@@ -14,7 +14,7 @@
 | 📄 **Page du plugin** | Accessible depuis le menu du tableau de bord : état de la vérification, dernier changelog traduit, configuration. |
 | 🌍 **Nouveautés traduites** | Les notes de version GitHub (rédigées en anglais) sont traduites avec Google, LibreTranslate ou DeepL, sans abîmer leur mise en forme. Un bouton permet de revenir au texte original. |
 | 📝 **Journal d'activité** | Une entrée est ajoutée au journal d'activité de Jellyfin à chaque nouvelle version. |
-| 📣 **Notifications** | Message dans les sessions Jellyfin des administrateurs et, en option, notification ntfy, Discord, Telegram ou webhook. |
+| 📣 **Notifications** | Message dans les sessions Jellyfin des administrateurs et, en option, notification ntfy, Discord, Telegram ou webhook. Voir [[Notifications]]. |
 | ⏱️ **Tâche planifiée** | La vérification a lieu au démarrage du serveur, puis toutes les 6 heures. |
 
 ## Fonctionnement
@@ -30,6 +30,7 @@
 ## Pour aller plus loin
 
 - [[Traduction]] : choisir un service, langues, fonctionnement.
+- [[Notifications]] : message dans Jellyfin, ntfy, Discord, Telegram, webhook.
 - [[Bandeau du tableau de bord|Bandeau-du-tableau-de-bord]] : comment le bandeau est installé, cas de Docker et du plugin File Transformation.
 - [[Dépannage]] : questions fréquentes et solutions.
 - [[Développement]] : compiler, tester, publier une version, API.

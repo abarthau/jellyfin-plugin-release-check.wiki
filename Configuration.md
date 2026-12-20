@@ -35,6 +35,8 @@ Détails dans [[Traduction]].
 
 ## Onglet Notifications
 
+Pas-à-pas pour chaque service, exemple Home Assistant et dépannage : voir [[Notifications]].
+
 | Réglage | Par défaut | Description |
 |---|---|---|
 | **Afficher un message dans les sessions Jellyfin des administrateurs** | oui | Message « Jellyfin X est disponible » sur chaque appareil connecté (navigateur, application mobile, TV). Un administrateur absent le voit à sa prochaine connexion. Une seule fois par administrateur et par version. |

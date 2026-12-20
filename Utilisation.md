@@ -49,7 +49,7 @@ Un panneau repliable à quatre onglets : **Vérification**, **Affichage**, **Tra
 
 ## Les notifications
 
-Chaque administrateur reçoit, une fois par version, un message « Jellyfin X est disponible » dans ses sessions Jellyfin ouvertes (navigateur, mobile, TV), ou à sa prochaine connexion. Vous pouvez aussi recevoir la nouvelle version sur votre téléphone ou votre messagerie (ntfy, Discord, Telegram, webhook) : voir [[Configuration]].
+Chaque administrateur reçoit, une fois par version, un message « Jellyfin X est disponible » dans ses sessions Jellyfin ouvertes (navigateur, mobile, TV), ou à sa prochaine connexion. Vous pouvez aussi recevoir la nouvelle version sur votre téléphone ou votre messagerie (ntfy, Discord, Telegram, webhook) : voir [[Notifications]].
 
 ## Le journal d'activité
 

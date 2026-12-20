@@ -49,7 +49,11 @@ A collapsible panel with four tabs: **Check**, **Display**, **Translation**, **N
 
 ## Notifications
 
-Each administrator gets a 
+Each administrator gets a “Jellyfin X is available” message once per release in their open Jellyfin sessions (web, mobile, TV), or at their next sign-in. You can also get the new release on your phone or chat app (ntfy, Discord, Telegram, webhook): see [[Notifications|Setting-up-notifications]].
+
+![“Jellyfin 12.5.0 is available” message in Jellyfin and ntfy notification on a phone](https://raw.githubusercontent.com/abarthau/jellyfin-plugin-release-check/main/docs/images/notifications-en.svg)
+
+## The activity log
 
 For each new release found, a “Jellyfin X is available” entry is added to the **activity log** (shown on the dashboard home page). It is added only once per release.
 
