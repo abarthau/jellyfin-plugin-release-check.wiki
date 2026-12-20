@@ -4,7 +4,7 @@
 
 ## Ce que fait le plugin
 
-| | |
+| Fonction | Description |
 |---|---|
 | 🔔 **Bandeau sur le tableau de bord** | Un bandeau « Jellyfin X est disponible » apparaît en haut de l'accueil du tableau de bord, pour les administrateurs. |
 | 📄 **Page du plugin** | Accessible depuis le menu du tableau de bord : état de la vérification, dernier changelog traduit, configuration. |
