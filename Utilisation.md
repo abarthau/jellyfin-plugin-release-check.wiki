@@ -6,8 +6,7 @@ Release Check n'est visible que des **administrateurs** du serveur.
 
 Quand une version plus récente que celle installée est publiée, un bandeau apparaît en haut de l'**accueil du tableau de bord** :
 
-> **Jellyfin 12.5.0 est disponible** — version installée : 12.4.0  
-> [Voir les nouveautés] [Masquer]
+![Bandeau « Jellyfin 12.5.0 est disponible » sur le tableau de bord](https://raw.githubusercontent.com/abarthau/jellyfin-plugin-release-check/main/docs/images/dashboard-banner.svg)
 
 - **Voir les nouveautés** ouvre une fenêtre listant toutes les versions plus récentes que la vôtre, avec leurs notes traduites.
 - **Masquer** cache le bandeau jusqu'à la version suivante (ce choix est mémorisé par le navigateur).
@@ -19,6 +18,8 @@ Il n'apparaît **que s'il existe une mise à jour**. Si votre serveur est à jou
 ## La page du plugin
 
 Ouvrez **Tableau de bord → Release Check** (dans le menu, rubrique des plugins). La page se compose de trois blocs.
+
+![Page du plugin : état, dernier changelog traduit, configuration](https://raw.githubusercontent.com/abarthau/jellyfin-plugin-release-check/main/docs/images/plugin-page.svg)
 
 ### 1. L'état de la vérification
 

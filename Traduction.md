@@ -2,6 +2,8 @@
 
 Les notes de version de Jellyfin sont rédigées en anglais sur GitHub. Release Check les traduit à la demande, quand vous ouvrez un changelog.
 
+![Notes de version en anglais traduites en français, mise en forme préservée](https://raw.githubusercontent.com/abarthau/jellyfin-plugin-release-check/main/docs/images/translation.svg)
+
 ## Choisir un service
 
 | Service | Clé | Avantages | Limites |
