@@ -39,4 +39,4 @@
 |---|---|
 | 1.0.0 et plus | 12.4 et plus |
 
-Le plugin est distribué sous licence [AGPL-3.0](https://github.com/abarthau/jellyfin-plugin-release-check/blob/main/LICENSE).
+Le plugin est distribué sous licence [GPL-3.0](https://github.com/abarthau/jellyfin-plugin-release-check/blob/main/LICENSE).

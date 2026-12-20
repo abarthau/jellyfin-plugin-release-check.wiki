@@ -13,7 +13,7 @@ Quand une version plus récente que celle installée est publiée, un bandeau ap
 - **Voir les nouveautés** ouvre une fenêtre listant toutes les versions plus récentes que la vôtre, avec leurs notes traduites.
 - **Masquer** cache le bandeau jusqu'à la version suivante (ce choix est mémorisé par le navigateur).
 
-Le bandeau est traduit en français, anglais, allemand, espagnol, italien, portugais et néerlandais, selon la langue de votre interface.
+Le bandeau et la page du plugin sont traduits en français, anglais, allemand, espagnol, italien, portugais et néerlandais, selon la langue de votre interface.
 
 Il n'apparaît **que s'il existe une mise à jour**. Si votre serveur est à jour, c'est normal de ne rien voir. S'il ne s'affiche jamais, voir [[Bandeau du tableau de bord|Bandeau-du-tableau-de-bord]].
 
@@ -53,6 +53,6 @@ Un panneau repliable à trois onglets : **Vérification**, **Affichage**, **Trad
 
 ## La tâche planifiée
 
-**Tableau de bord → Tâches planifiées → Release Check → Rechercher une nouvelle version de Jellyfin.**
+**Tableau de bord → Tâches planifiées → Release Check → Rechercher une nouvelle version de Jellyfin** (le nom suit la langue du serveur).
 
 Par défaut : au démarrage du serveur, puis toutes les 6 heures. Vous pouvez modifier ces déclencheurs ou lancer la tâche à la main.

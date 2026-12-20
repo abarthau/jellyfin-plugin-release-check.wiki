@@ -39,6 +39,6 @@
 |---|---|
 | 1.0.0 and later | 12.4 and later |
 
-> ℹ️ The banner and the release notes window are translated into English, French, German, Spanish, Italian, Portuguese and Dutch. The plugin page in the dashboard is currently in French only.
+> ℹ️ The banner and the release notes window are translated into English, French, German, Spanish, Italian, Portuguese and Dutch. So is the plugin page in the dashboard (since version 1.2.0).
 
-The plugin is released under the [AGPL-3.0](https://github.com/abarthau/jellyfin-plugin-release-check/blob/main/LICENSE) license.
+The plugin is released under the [GPL-3.0](https://github.com/abarthau/jellyfin-plugin-release-check/blob/main/LICENSE) license.

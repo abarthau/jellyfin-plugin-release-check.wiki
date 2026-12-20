@@ -2,36 +2,36 @@
 
 # Settings
 
-Settings are on the plugin page (**Dashboard → Release Check**), in the **Configuration du plugin** panel. Click **Enregistrer** (save) after your changes: a new check runs right away.
+Settings are on the plugin page (**Dashboard → Release Check**), in the **Plugin settings** panel. Click **Save** after your changes: a new check runs right away.
 
-> ℹ️ The plugin page is currently in French only. French labels are given below with their English meaning.
+> ℹ️ Since version 1.2.0, the plugin page follows your interface language (English, French, German, Spanish, Italian, Portuguese or Dutch; English otherwise).
 
-## Vérification tab (check)
+## Check tab
 
 | Setting | Default | Description |
 |---|---|---|
-| **Dépôt GitHub surveillé** (watched GitHub repository) | `jellyfin/jellyfin` | Repository whose releases are followed, as `owner/repository`. |
-| **Signaler aussi les versions de test** (also report test versions) | off | Also takes *beta* and *rc* versions into account. Handy to try new features before release, or to check that the banner shows up. |
-| **Jeton GitHub** (GitHub token) | empty | Optional. Without a token, GitHub allows 60 requests per hour per IP address, which is plenty. A fine-grained token with read-only public access lifts this limit. |
+| **Watched GitHub repository** | `jellyfin/jellyfin` | Repository whose releases are followed, as `owner/repository`. |
+| **Also report test versions** | off | Also takes *beta* and *rc* versions into account. Handy to try new features before release, or to check that the banner shows up. |
+| **GitHub token** | empty | Optional. Without a token, GitHub allows 60 requests per hour per IP address, which is plenty. A fine-grained token with read-only public access lifts this limit. |
 
 The check **frequency** is set in the scheduled tasks (see [[Usage]]).
 
-## Affichage tab (display)
+## Display tab
 
 | Setting | Default | Description |
 |---|---|---|
-| **Afficher un bandeau sur le tableau de bord** (show a dashboard banner) | on | Shows the banner when an update is available. See [[Dashboard banner|Dashboard-banner]]. |
-| **Ajouter une entrée au journal d'activité** (add an activity log entry) | on | One entry per new release. |
+| **Show a banner on the dashboard** | on | Shows the banner when an update is available. See [[Dashboard banner|Dashboard-banner]]. |
+| **Add an activity log entry** | on | One entry per new release. |
 
-## Traduction tab (translation)
+## Translation tab
 
 | Setting | Default | Description |
 |---|---|---|
-| **Service de traduction** (translation service) | Google Translate | Google (free, no key), LibreTranslate, DeepL, or no translation. |
-| **Adresse du serveur LibreTranslate** (LibreTranslate URL) | `https://libretranslate.com` | Shown with LibreTranslate. Your server's address, for example `http://192.168.1.10:5000`. |
-| **Clé d'API LibreTranslate** (LibreTranslate API key) | empty | Depends on the server. The public `libretranslate.com` server requires one. |
-| **Clé d'API DeepL** (DeepL API key) | empty | Shown with DeepL. Required. |
-| **Langue de traduction** (translation language) | each user's language | Leave empty so each administrator reads in their interface language. Pick a language to force it for everyone. |
+| **Translation service** | Google Translate | Google (free, no key), LibreTranslate, DeepL, or no translation. |
+| **LibreTranslate server address** | `https://libretranslate.com` | Shown with LibreTranslate. Your server's address, for example `http://192.168.1.10:5000`. |
+| **LibreTranslate API key** | empty | Depends on the server. The public `libretranslate.com` server requires one. |
+| **DeepL API key** | empty | Shown with DeepL. Required. |
+| **Translation language** | each user's interface language | Keep the default so each administrator reads in their interface language. Pick a language to force it for everyone. |
 
 Details in [[Translation]].
 
