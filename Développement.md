@@ -1,3 +1,5 @@
+**🇫🇷 Français** · [[🇬🇧 English|Development]]
+
 # Développement
 
 ## Prérequis

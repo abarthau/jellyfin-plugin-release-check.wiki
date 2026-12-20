@@ -1,3 +1,5 @@
+**🇫🇷 Français** · [[🇬🇧 English|Translation]]
+
 # Traduction des nouveautés
 
 Les notes de version de Jellyfin sont rédigées en anglais sur GitHub. Release Check les traduit à la demande, quand vous ouvrez un changelog.

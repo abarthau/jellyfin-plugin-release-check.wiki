@@ -1,3 +1,5 @@
+**🇫🇷 Français** · [[🇬🇧 English|Dashboard-banner]]
+
 # Bandeau du tableau de bord
 
 Jellyfin ne permet pas aux plugins d'ajouter directement des éléments au tableau de bord. Release Check ajoute donc un petit script à l'interface web, qui affiche le bandeau quand une mise à jour existe.

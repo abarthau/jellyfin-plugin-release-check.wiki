@@ -1,19 +1,29 @@
 ### Release Check
 
+**🇫🇷 Français**
+
 - [[Accueil|Home]]
 - [[Installation]]
 - [[Utilisation]]
 - [[Configuration]]
-
-**Approfondir**
-
 - [[Traduction]]
 - [[Bandeau du tableau de bord|Bandeau-du-tableau-de-bord]]
 - [[Dépannage]]
 - [[Développement]]
 
-**Liens**
+**🇬🇧 English**
 
-- [Code source](https://github.com/abarthau/jellyfin-plugin-release-check)
-- [Versions](https://github.com/abarthau/jellyfin-plugin-release-check/releases)
-- [Signaler un problème](https://github.com/abarthau/jellyfin-plugin-release-check/issues)
+- [[Home|English]]
+- [[Installing]]
+- [[Usage]]
+- [[Settings]]
+- [[Translation]]
+- [[Dashboard banner|Dashboard-banner]]
+- [[Troubleshooting]]
+- [[Development]]
+
+**Liens · Links**
+
+- [Code source · Source code](https://github.com/abarthau/jellyfin-plugin-release-check)
+- [Versions · Releases](https://github.com/abarthau/jellyfin-plugin-release-check/releases)
+- [Signaler un problème · Report an issue](https://github.com/abarthau/jellyfin-plugin-release-check/issues)

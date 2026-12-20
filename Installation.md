@@ -1,3 +1,5 @@
+**🇫🇷 Français** · [[🇬🇧 English|Installing]]
+
 # Installation
 
 Jellyfin **12.4** ou plus récent est nécessaire.

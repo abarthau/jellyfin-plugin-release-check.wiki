@@ -1,3 +1,5 @@
+**🇫🇷 Français** · [[🇬🇧 English|Usage]]
+
 # Utilisation
 
 Release Check n'est visible que des **administrateurs** du serveur.

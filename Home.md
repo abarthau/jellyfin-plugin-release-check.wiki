@@ -1,5 +1,7 @@
 ![Release Check : les nouveautés de Jellyfin sur votre tableau de bord, dans votre langue](https://raw.githubusercontent.com/abarthau/jellyfin-plugin-release-check/main/docs/images/banner.svg)
 
+**🇫🇷 Français** · [[🇬🇧 English|English]]
+
 # Release Check pour Jellyfin
 
 **Release Check** est un plugin Jellyfin qui vous prévient quand une nouvelle version de Jellyfin est disponible et vous présente ses nouveautés **traduites dans la langue de votre interface**.

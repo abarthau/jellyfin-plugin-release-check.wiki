@@ -1,3 +1,5 @@
+**🇫🇷 Français** · [[🇬🇧 English|Settings]]
+
 # Configuration
 
 Les réglages se trouvent sur la page du plugin (**Tableau de bord → Release Check**), dans le panneau **Configuration du plugin**. Cliquez sur **Enregistrer** après vos modifications : une vérification est relancée aussitôt.

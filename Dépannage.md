@@ -1,3 +1,5 @@
+**🇫🇷 Français** · [[🇬🇧 English|Troubleshooting]]
+
 # Dépannage
 
 ## Où trouver les journaux ?
