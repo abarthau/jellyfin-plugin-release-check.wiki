@@ -45,7 +45,11 @@ Au-dessus du texte :
 
 ### 3. La configuration du plugin
 
-Un panneau repliable à trois onglets : **Vérification**, **Affichage**, **Traduction**. Voir [[Configuration]].
+Un panneau repliable à quatre onglets : **Vérification**, **Affichage**, **Traduction**, **Notifications**. Voir [[Configuration]].
+
+## Les notifications
+
+Chaque administrateur reçoit, une fois par version, un message « Jellyfin X est disponible » dans ses sessions Jellyfin ouvertes (navigateur, mobile, TV), ou à sa prochaine connexion. Vous pouvez aussi recevoir la nouvelle version sur votre téléphone ou votre messagerie (ntfy, Discord, Telegram, webhook) : voir [[Configuration]].
 
 ## Le journal d'activité
 

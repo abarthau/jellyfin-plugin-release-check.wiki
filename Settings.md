@@ -35,6 +35,19 @@ The check **frequency** is set in the scheduled tasks (see [[Usage]]).
 
 Details in [[Translation]].
 
+## Notifications tab
+
+| Setting | Default | Description |
+|---|---|---|
+| **Show a message in administrators' Jellyfin sessions** | on | “Jellyfin X is available” message on every connected device (web, mobile app, TV). An administrator who is away sees it at their next sign-in. Once per administrator and per release. |
+| **Also send to** | nothing else | ntfy, Discord, Telegram or generic webhook. Once per release. |
+| **ntfy server** / **ntfy topic** / **ntfy access token** | `https://ntfy.sh` / empty / empty | Subscribe to the topic in the ntfy app. On ntfy.sh, topics are public: pick a hard-to-guess name, or use your own server with a token. |
+| **Discord webhook URL** | empty | *Channel settings → Integrations → Webhooks → New webhook → Copy URL.* |
+| **Telegram bot token** / **chat ID** | empty | Create a bot with @BotFather, send it a message, then enter your chat ID (given for example by @userinfobot). |
+| **Webhook URL** | empty | Receives a JSON POST: `event` (`jellyfin.update_available`), `title`, `message`, `installedVersion`, `latestVersion`, `tag`, `url`, `language`, `releaseNotes` (translated). Suitable for Home Assistant, n8n or Apprise. |
+
+External notifications include an excerpt of the release notes, translated into the language forced in the Translation tab, otherwise the server language. **Send a test notification** saves the settings, then sends a test with the latest published release: a message in your sessions and a notification to the chosen service. Any error (address, token…) is shown right away.
+
 ## Where are the settings stored?
 
 In the `plugins/configurations/Jellyfin.Plugin.ReleaseCheck.xml` file of your Jellyfin configuration. API keys and the GitHub token are stored in plain text there, as with other plugins: protect access to that folder.

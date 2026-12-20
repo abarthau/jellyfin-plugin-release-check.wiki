@@ -33,6 +33,19 @@ La **fréquence** de vérification se règle dans les tâches planifiées (voir 
 
 Détails dans [[Traduction]].
 
+## Onglet Notifications
+
+| Réglage | Par défaut | Description |
+|---|---|---|
+| **Afficher un message dans les sessions Jellyfin des administrateurs** | oui | Message « Jellyfin X est disponible » sur chaque appareil connecté (navigateur, application mobile, TV). Un administrateur absent le voit à sa prochaine connexion. Une seule fois par administrateur et par version. |
+| **Envoyer aussi à** | rien d'autre | ntfy, Discord, Telegram ou webhook générique. Une seule fois par version. |
+| **Serveur ntfy** / **Sujet ntfy** / **Jeton d'accès ntfy** | `https://ntfy.sh` / vide / vide | Abonnez-vous au sujet dans l'application ntfy. Sur ntfy.sh, le sujet est public : choisissez un nom difficile à deviner, ou utilisez votre propre serveur avec un jeton. |
+| **URL du webhook Discord** | vide | *Paramètres du salon → Intégrations → Webhooks → Nouveau webhook → Copier l'URL.* |
+| **Jeton du bot Telegram** / **Identifiant de la conversation** | vide | Créez un bot avec @BotFather, envoyez-lui un message, puis indiquez l'identifiant de votre conversation (donné par exemple par @userinfobot). |
+| **URL du webhook** | vide | Reçoit en POST un JSON : `event` (`jellyfin.update_available`), `title`, `message`, `installedVersion`, `latestVersion`, `tag`, `url`, `language`, `releaseNotes` (traduites). Adapté à Home Assistant, n8n ou Apprise. |
+
+Les notifications externes contiennent un extrait des nouveautés, traduit dans la langue imposée dans l'onglet Traduction, sinon dans celle du serveur. **Envoyer une notification de test** enregistre les réglages puis envoie un test avec la dernière version publiée : un message dans vos sessions et une notification au service choisi. Une erreur (adresse, jeton…) est affichée aussitôt.
+
 ## Où sont stockés les réglages ?
 
 Dans le fichier `plugins/configurations/Jellyfin.Plugin.ReleaseCheck.xml` de la configuration de Jellyfin. Les clés d'API et le jeton GitHub y sont enregistrés en clair, comme pour les autres plugins : protégez l'accès à ce dossier.

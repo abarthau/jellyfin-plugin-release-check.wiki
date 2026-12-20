@@ -45,9 +45,11 @@ Above the text:
 
 ### 3. Plugin settings
 
-A collapsible panel with three tabs: **Check**, **Display**, **Translation**. See [[Settings]].
+A collapsible panel with four tabs: **Check**, **Display**, **Translation**, **Notifications**. See [[Settings]].
 
-## The activity log
+## Notifications
+
+Each administrator gets a 
 
 For each new release found, a “Jellyfin X is available” entry is added to the **activity log** (shown on the dashboard home page). It is added only once per release.
 
